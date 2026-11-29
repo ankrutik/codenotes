@@ -1,9 +1,10 @@
-- #linux/distro
+- #linux/distro #fedora
 - “Workstation” variant is meant for developers.
 - **Uses rpm files**, not deb.
 - **When updating Linux, check...**
 	- Will **Gnome** be updated as part of the Linux update?
 		- Do your installed applications have an update for that Gnome version?
+- **When Fedora boots up, you will see multiple options.** Fedora keeps the last 3 kernels by default to have an option to roll back in case something does not work.
 - # Regulars
 	- Restart or reboot fedora
 		- ```bash
@@ -100,6 +101,16 @@
   ```bash
   sudo dnf install wmctrl
   ```
+- # Kernels
+	- When Fedora boots up, you will see multiple options. Fedora keeps the last 3 kernels by default to have an option to roll back in case something does not work.
+	- List kernels
+		- ```bash
+		  rpm -q kernel
+		  ```
+	- To remove a certain kernel
+		- ```bash
+		  sudo dnf remove kernel-core-<version> kernel-modules-<version> kernel-<version>
+		  ```
 - # Usage
 - ## Software Updates
   Check what needs update in the "Software" application, but prefer bash to actually update.
